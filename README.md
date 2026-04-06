@@ -1,5 +1,10 @@
 # Penjelasan Kode Program Fuzzy Logic Menggunakan Python (scikit-fuzzy)
 
+Output Program
+
+![Kasus 1](gambarkasus1.png)
+![Kasus 2](gambarkasus2.png)
+
 Dokumen ini berisi penjelasan struktur dan fungsi dari kode program yang mengimplementasikan **Fuzzy Logic Mamdani** menggunakan library **scikit-fuzzy** pada Python.
 
 Penjelasan difokuskan pada bagian kode dan fungsi setiap baris atau blok program.
